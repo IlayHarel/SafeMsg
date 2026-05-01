@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SafeMsg - Phishing Message Checker</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="hero-wrap">
+        <div class="logo-shell">
+          <img
+            class="brand-logo"
+            src="assets/logo.png"
+            alt="SafeMsg logo"
+          />
+        </div>
+        <div class="title-wrap">
+          <h1>SafeMsg - Phishing Message Checker</h1>
+          <p class="subtitle">Paste a message, click check, and get a 0-100 risk score.</p>
+        </div>
+      </div>
+      <div class="server-box">
+        <label for="serverUrl">Server</label>
+        <input id="serverUrl" type="text" value="" placeholder="Leave empty = https://same-device:5000" />
+        <button id="pingBtn" class="btn secondary" type="button">Check Connection</button>
+        <div id="pingResult" class="hint"></div>
+      </div>
+    </header>
+
+    <section class="card">
+      <label class="label" for="msg">Message to Check</label>
+      <textarea id="msg" placeholder="Paste the message you received here..."></textarea>
+
+      <div class="row">
+        <button id="checkBtn" class="btn primary" type="button">Check Message</button>
+        <button id="clearBtn" class="btn ghost" type="button">Clear</button>
+        <div id="statusLine" class="hint"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="result-head">
+        <div>
+          <h2>Result</h2>
+          <p class="subtitle">Color is based on score: green 0-30, orange 31-70, red 71-100.</p>
+        </div>
+        <div class="score-wrap">
+          <div class="score-badge" id="scoreBadge">—</div>
+          <div class="status-badge" id="statusBadge">—</div>
+        </div>
+      </div>
+
+      <div class="bar">
+        <div id="riskBar" class="bar-fill" style="width:0%"></div>
+      </div>
+
+      <div class="explanation explanation-ltr" id="explanation" dir="ltr">Enter a message and click "Check Message".</div>
+
+      <details class="details" open>
+        <summary>Details</summary>
+        <ul id="detailsList" class="details-list-ltr" dir="ltr"></ul>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <span>Created by Ilay Harel</span>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

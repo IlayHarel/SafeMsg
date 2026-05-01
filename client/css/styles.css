@@ -1,0 +1,99 @@
+:root{
+  --bg: #0b1020;
+  --card: rgba(255,255,255,0.07);
+  --stroke: rgba(255,255,255,0.12);
+  --text: rgba(255,255,255,0.92);
+  --muted: rgba(255,255,255,0.68);
+  --shadow: 0 10px 30px rgba(0,0,0,0.35);
+  --radius: 18px;
+}
+*{ box-sizing:border-box; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans Hebrew", sans-serif;
+  background: radial-gradient(1200px 700px at 70% 15%, rgba(93,134,255,0.25), transparent 60%),
+              radial-gradient(900px 600px at 20% 0%, rgba(255,163,102,0.18), transparent 55%),
+              var(--bg);
+  color: var(--text);
+}
+.container{ width:min(980px,92vw); margin:26px auto 50px; display:flex; flex-direction:column; gap:16px; }
+.header{ display:flex; justify-content:space-between; align-items:flex-start; gap:16px; padding:10px 2px; }
+.hero-wrap{ display:flex; align-items:center; gap:14px; }
+.logo-shell{
+  width:80px; height:80px; border-radius:16px; overflow:hidden;
+}
+.brand-logo{ width:100%; height:100%; object-fit:cover; }
+h1{ margin:0; font-size:28px; }
+h2{ margin:0; font-size:18px; }
+.subtitle{ margin:6px 0 0; color:var(--muted); font-size:13px; line-height:1.35; }
+.card{
+  background:var(--card);
+  border:1px solid var(--stroke);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:16px;
+  backdrop-filter: blur(8px);
+}
+.label{ display:block; margin-bottom:8px; color:var(--muted); font-size:13px; }
+textarea{
+  width:100%; min-height:140px; resize:vertical;
+  border-radius:14px; border:1px solid var(--stroke);
+  background:rgba(0,0,0,0.24); color:var(--text);
+  padding:12px; outline:none; line-height:1.55;
+}
+textarea:focus, .server-box input:focus{
+  border-color: rgba(138,175,255,0.75);
+  box-shadow: 0 0 0 3px rgba(93,134,255,0.25);
+}
+.row{ display:flex; align-items:center; gap:10px; margin-top:12px; flex-wrap:wrap; }
+.btn{
+  border-radius:14px; border:1px solid var(--stroke); padding:10px 12px; cursor:pointer;
+  color:var(--text); background:rgba(255,255,255,0.08);
+  transition: transform 120ms ease, filter 120ms ease, box-shadow 120ms ease;
+}
+.btn.primary{ background:rgba(93,134,255,0.26); }
+.btn.secondary{ background:rgba(255,255,255,0.06); }
+.btn.ghost{ background:transparent; }
+.btn:hover{ filter:brightness(1.08); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+.hint{ color:var(--muted); font-size:13px; }
+.server-box{
+  min-width:280px; background:rgba(255,255,255,0.05); border:1px solid var(--stroke);
+  border-radius:16px; padding:12px;
+}
+.server-box label{ display:block; color:var(--muted); font-size:12px; margin-bottom:6px; }
+.server-box input{
+  width:100%; border-radius:12px; border:1px solid var(--stroke);
+  background:rgba(0,0,0,0.22); color:var(--text);
+  padding:8px 10px; outline:none; margin-bottom:8px;
+}
+.result-head{ display:flex; justify-content:space-between; gap:14px; align-items:flex-start; }
+.score-wrap{ display:flex; gap:10px; align-items:center; }
+.score-badge, .status-badge{
+  border-radius:14px; border:1px solid var(--stroke);
+  padding:10px 12px; text-align:center; background:rgba(255,255,255,0.06);
+}
+.score-badge{ min-width:68px; font-weight:700; }
+.status-badge{ min-width:96px; background:rgba(255,255,255,0.04); }
+.bar{ margin-top:12px; height:12px; border-radius:999px; border:1px solid var(--stroke); background:rgba(0,0,0,0.22); overflow:hidden; }
+.bar-fill{ height:100%; width:0%; border-radius:999px; background:rgba(93,134,255,0.65); transition:width 200ms ease; }
+.explanation{
+  margin-top:12px; padding:12px; border-radius:14px; border:1px dashed rgba(255,255,255,0.18);
+  background:rgba(0,0,0,0.16); line-height:1.55; white-space:pre-wrap;
+}
+.explanation-ltr{
+  direction:ltr;
+  text-align:left;
+  unicode-bidi:bidi-override;
+}
+.details{ margin-top:12px; }
+.details summary{ cursor:pointer; color:var(--muted); }
+.details ul{ margin:10px 0 0; padding:0 18px 0 0; }
+/* Details content is server output in English: force LTR and left-align for correct reading. */
+.details-list-ltr{ direction:ltr; text-align:left; }
+.details li{ margin:6px 0; color:rgba(255,255,255,0.82); font-size:13px; }
+.footer{ color:rgba(255,255,255,0.45); font-size:12px; padding:10px 2px; }
+
+@media (max-width: 820px){
+  .header{ flex-direction:column; }
+  .server-box{ width:100%; min-width:0; }
+}

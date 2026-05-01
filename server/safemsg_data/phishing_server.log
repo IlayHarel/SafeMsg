@@ -1,0 +1,424 @@
+2026-03-27 00:14:41,742 INFO phishing_server - server_starting host=0.0.0.0 port=5000
+2026-03-27 00:14:49,813 INFO phishing_server - server_starting host=0.0.0.0 port=5000
+2026-03-27 00:14:53,121 INFO phishing_server - server_starting host=0.0.0.0 port=5000
+2026-03-27 00:15:14,113 INFO phishing_server - request_started route=/check-msg request_id=ad516394-93c4-474e-ac88-2bcf6fe61f31
+2026-03-27 00:15:14,115 INFO phishing_server - link_scan_started url_count=1
+2026-03-27 00:15:15,372 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-27 00:15:15,384 INFO phishing_server - Analysis result stored in cache
+2026-03-27 00:15:15,385 INFO phishing_server - analysis_completed result_status=OK score=30 finding_count=1
+2026-03-27 00:15:15,385 INFO phishing_server - request_completed route=/check-msg request_id=ad516394-93c4-474e-ac88-2bcf6fe61f31 status=200 result_status=OK score=30
+2026-03-27 00:18:30,710 INFO phishing_server - server_starting host=0.0.0.0 port=5000
+2026-03-27 14:34:32,346 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https
+2026-03-27 14:34:49,864 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https
+2026-03-27 14:35:31,242 INFO phishing_server - request_started route=/server-status
+2026-03-27 14:35:31,244 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 14:35:58,489 INFO phishing_server - request_started route=/server-status
+2026-03-27 14:35:58,489 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 14:37:21,389 INFO phishing_server - request_started route=/server-status
+2026-03-27 14:37:21,390 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 14:37:26,270 INFO phishing_server - request_started route=/server-status
+2026-03-27 14:37:26,272 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 14:41:14,436 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https
+2026-03-27 14:43:48,968 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https
+2026-03-27 14:49:16,705 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=False
+2026-03-27 14:49:55,186 INFO phishing_server - request_started route=/server-status
+2026-03-27 14:49:55,187 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 14:49:58,726 INFO phishing_server - request_started route=/server-status
+2026-03-27 14:49:58,727 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 14:50:14,551 INFO phishing_server - request_started route=/check-msg request_id=8e51e299-8575-484c-bdc5-1f140f1f3646
+2026-03-27 14:50:14,555 INFO phishing_server - link_scan_started url_count=1
+2026-03-27 14:50:15,698 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-27 14:50:15,720 INFO phishing_server - Analysis result stored in cache
+2026-03-27 14:50:15,720 INFO phishing_server - analysis_completed result_status=OK score=30 finding_count=1
+2026-03-27 14:50:15,720 INFO phishing_server - request_completed route=/check-msg request_id=8e51e299-8575-484c-bdc5-1f140f1f3646 status=200 result_status=OK score=30
+2026-03-27 14:50:16,773 INFO phishing_server - request_started route=/check-msg request_id=2c05530d-0e1c-4b43-a627-7477750c6fab
+2026-03-27 14:50:16,792 INFO phishing_server - Analysis cache hit
+2026-03-27 14:50:16,792 INFO phishing_server - request_completed route=/check-msg request_id=2c05530d-0e1c-4b43-a627-7477750c6fab status=200 result_status=OK score=30
+2026-03-27 14:50:17,637 INFO phishing_server - request_started route=/check-msg request_id=699d71a2-ce95-4c04-a6c2-a8897ac149b2
+2026-03-27 14:50:17,645 INFO phishing_server - Analysis cache hit
+2026-03-27 14:50:17,646 INFO phishing_server - request_completed route=/check-msg request_id=699d71a2-ce95-4c04-a6c2-a8897ac149b2 status=200 result_status=OK score=30
+2026-03-27 14:50:18,011 INFO phishing_server - request_started route=/check-msg request_id=e0f0e980-dbf8-4356-ad03-375e42b7394a
+2026-03-27 14:50:18,027 INFO phishing_server - Analysis cache hit
+2026-03-27 14:50:18,027 INFO phishing_server - request_completed route=/check-msg request_id=e0f0e980-dbf8-4356-ad03-375e42b7394a status=200 result_status=OK score=30
+2026-03-27 14:50:18,232 INFO phishing_server - request_started route=/check-msg request_id=52e48af2-3005-4d23-8edb-accb4042f6e8
+2026-03-27 14:50:18,254 INFO phishing_server - Analysis cache hit
+2026-03-27 14:50:18,255 INFO phishing_server - request_completed route=/check-msg request_id=52e48af2-3005-4d23-8edb-accb4042f6e8 status=200 result_status=OK score=30
+2026-03-27 15:48:02,360 INFO phishing_server - request_started route=/server-status
+2026-03-27 15:48:02,393 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 15:52:56,023 INFO phishing_server - request_started route=/check-msg request_id=f29c6f23-49dd-4272-8601-874ab5d85e0d
+2026-03-27 15:52:56,133 INFO phishing_server - link_scan_started url_count=0
+2026-03-27 15:52:56,134 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-27 15:52:56,284 INFO phishing_server - Analysis result stored in cache
+2026-03-27 15:52:56,284 INFO phishing_server - analysis_completed result_status=OK score=0 finding_count=0
+2026-03-27 15:52:56,285 INFO phishing_server - request_completed route=/check-msg request_id=f29c6f23-49dd-4272-8601-874ab5d85e0d status=200 result_status=OK score=0
+2026-03-27 15:53:00,012 INFO phishing_server - request_started route=/check-msg request_id=7577931b-be9a-4f36-aaec-0759c6ca80a2
+2026-03-27 15:53:00,063 INFO phishing_server - Analysis cache hit
+2026-03-27 15:53:00,063 INFO phishing_server - request_completed route=/check-msg request_id=7577931b-be9a-4f36-aaec-0759c6ca80a2 status=200 result_status=OK score=0
+2026-03-27 15:53:08,061 INFO phishing_server - request_started route=/check-msg request_id=f9a2fdc3-f5aa-4bac-bd8d-fd15f58215f7
+2026-03-27 15:53:08,070 INFO phishing_server - link_scan_started url_count=0
+2026-03-27 15:53:08,071 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-27 15:53:08,084 INFO phishing_server - Analysis result stored in cache
+2026-03-27 15:53:08,084 INFO phishing_server - analysis_completed result_status=OK score=0 finding_count=0
+2026-03-27 15:53:08,084 INFO phishing_server - request_completed route=/check-msg request_id=f9a2fdc3-f5aa-4bac-bd8d-fd15f58215f7 status=200 result_status=OK score=0
+2026-03-27 15:53:09,002 INFO phishing_server - request_started route=/check-msg request_id=862eb6c7-0eaa-404f-b1e2-e6c22cc969a8
+2026-03-27 15:53:09,039 INFO phishing_server - Analysis cache hit
+2026-03-27 15:53:09,039 INFO phishing_server - request_completed route=/check-msg request_id=862eb6c7-0eaa-404f-b1e2-e6c22cc969a8 status=200 result_status=OK score=0
+2026-03-27 15:53:20,011 INFO phishing_server - request_started route=/check-msg request_id=bd8beed0-04b6-48b7-ae83-f72898b9556c
+2026-03-27 15:53:20,026 INFO phishing_server - link_scan_started url_count=0
+2026-03-27 15:53:20,030 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-27 15:53:20,056 INFO phishing_server - Analysis result stored in cache
+2026-03-27 15:53:20,056 INFO phishing_server - analysis_completed result_status=WARNING score=33 finding_count=1
+2026-03-27 15:53:20,056 INFO phishing_server - request_completed route=/check-msg request_id=bd8beed0-04b6-48b7-ae83-f72898b9556c status=200 result_status=WARNING score=33
+2026-03-27 15:53:28,546 INFO phishing_server - request_started route=/check-msg request_id=0b7205d7-8334-4d65-abea-9637c0075fed
+2026-03-27 15:53:28,562 INFO phishing_server - Analysis cache hit
+2026-03-27 15:53:28,562 INFO phishing_server - request_completed route=/check-msg request_id=0b7205d7-8334-4d65-abea-9637c0075fed status=200 result_status=OK score=30
+2026-03-27 15:53:32,723 INFO phishing_server - request_started route=/check-msg request_id=0bdeefff-33a3-4d70-9910-ed9af9150263
+2026-03-27 15:53:32,727 INFO phishing_server - link_scan_started url_count=1
+2026-03-27 15:53:34,042 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-27 15:53:34,077 INFO phishing_server - Analysis result stored in cache
+2026-03-27 15:53:34,077 INFO phishing_server - analysis_completed result_status=OK score=30 finding_count=1
+2026-03-27 15:53:34,077 INFO phishing_server - request_completed route=/check-msg request_id=0bdeefff-33a3-4d70-9910-ed9af9150263 status=200 result_status=OK score=30
+2026-03-27 15:53:48,572 INFO phishing_server - request_started route=/server-status
+2026-03-27 15:53:48,572 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 16:31:44,694 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=False
+2026-03-27 16:32:39,502 INFO phishing_server - request_started route=/server-status
+2026-03-27 16:32:39,506 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 16:36:39,913 INFO phishing_server - request_started route=/server-status
+2026-03-27 16:36:39,917 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 16:36:50,475 INFO phishing_server - request_started route=/check-msg request_id=237a6d6e-db5a-46d9-b798-e7f03d2edd04
+2026-03-27 16:36:50,497 INFO phishing_server - Analysis cache hit
+2026-03-27 16:36:50,498 INFO phishing_server - request_completed route=/check-msg request_id=237a6d6e-db5a-46d9-b798-e7f03d2edd04 status=200 result_status=OK score=30
+2026-03-27 16:48:04,749 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=False
+2026-03-27 17:58:53,453 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=False
+2026-03-27 17:59:13,878 INFO phishing_server - request_started route=/server-status
+2026-03-27 17:59:13,878 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 18:01:09,977 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-27 18:01:26,422 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-27 18:02:22,950 INFO phishing_server - request_started route=/server-status
+2026-03-27 18:02:22,950 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-27 18:02:25,108 INFO phishing_server - request_started route=/check-msg request_id=59fc2d6e-8e54-4475-9ad1-00d9f27ba67f
+2026-03-27 18:02:25,126 INFO phishing_server - Analysis cache hit
+2026-03-27 18:02:25,126 INFO phishing_server - request_completed route=/check-msg request_id=59fc2d6e-8e54-4475-9ad1-00d9f27ba67f status=200 result_status=OK score=30
+2026-03-28 00:19:58,138 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_started url_count=0
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:54:01,123 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:54:01,137 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:54:01,137 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-03-28 00:54:01,137 INFO phishing_server - link_scan_completed finding_count=2
+2026-03-28 00:54:01,140 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:54:01,140 WARNING phishing_server - link_scan_ssrf_blocked
+2026-03-28 00:54:01,140 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:54:01,142 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:54:01,143 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:54:01,144 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:54:01,145 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:54:01,145 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:54:01,145 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:54:01,146 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:54:01,146 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:55:14,730 INFO phishing_server - link_scan_started url_count=0
+2026-03-28 00:55:14,730 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:55:14,730 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:55:14,730 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:55:14,739 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:55:14,739 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:55:14,745 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:55:14,745 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:55:14,750 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:55:14,750 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-03-28 00:55:14,750 INFO phishing_server - link_scan_completed finding_count=2
+2026-03-28 00:55:14,754 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:55:14,754 WARNING phishing_server - link_scan_ssrf_blocked
+2026-03-28 00:55:14,755 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:55:14,757 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:55:14,757 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:55:14,760 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:55:14,760 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:55:14,760 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:55:14,760 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:55:14,763 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:55:14,763 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:58:13,528 INFO phishing_server - link_scan_started url_count=0
+2026-03-28 00:58:13,530 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:58:13,532 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:58:13,532 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:58:13,532 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:58:13,532 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:58:13,540 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:58:13,542 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:58:13,546 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:58:13,546 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-03-28 00:58:13,546 INFO phishing_server - link_scan_completed finding_count=2
+2026-03-28 00:58:13,551 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:58:13,552 WARNING phishing_server - link_scan_ssrf_blocked
+2026-03-28 00:58:13,552 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:58:13,556 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:58:13,556 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 00:58:13,559 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:58:13,559 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:58:13,559 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 00:58:13,559 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 00:58:13,562 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 00:58:13,562 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:02:31,062 INFO phishing_server - link_scan_started url_count=0
+2026-03-28 01:02:31,062 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:02:31,064 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:02:31,064 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:02:31,067 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:02:31,068 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:02:31,070 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:02:31,070 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:02:31,071 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:02:31,073 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-03-28 01:02:31,073 INFO phishing_server - link_scan_completed finding_count=2
+2026-03-28 01:02:31,076 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:02:31,077 WARNING phishing_server - link_scan_ssrf_blocked
+2026-03-28 01:02:31,077 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:02:31,078 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:02:31,078 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:02:31,080 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:02:31,080 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:02:31,080 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:02:31,080 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:02:31,085 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:02:31,085 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_started url_count=0
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:10:34,381 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_completed finding_count=2
+2026-03-28 01:10:34,381 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:10:34,381 WARNING phishing_server - link_scan_ssrf_blocked
+2026-03-28 01:10:34,396 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:10:34,397 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:10:34,400 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:10:34,401 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:10:34,401 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:10:34,401 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:10:34,401 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:10:34,407 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:10:34,407 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:11:24,202 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-28 01:15:35,576 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-28 01:16:01,958 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-28 01:17:05,399 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-28 01:17:24,171 INFO phishing_server - link_scan_started url_count=0
+2026-03-28 01:17:24,171 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:17:24,174 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:17:24,174 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:17:24,174 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:17:24,174 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:17:24,174 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:17:24,179 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:17:24,181 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:17:24,181 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-03-28 01:17:24,181 INFO phishing_server - link_scan_completed finding_count=2
+2026-03-28 01:17:24,183 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:17:24,183 WARNING phishing_server - link_scan_ssrf_blocked
+2026-03-28 01:17:24,183 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:17:24,184 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:17:24,184 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:17:24,187 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:17:24,187 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:17:24,187 INFO phishing_server - link_scan_started url_count=2
+2026-03-28 01:17:24,187 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:17:24,190 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:17:24,190 INFO phishing_server - link_scan_completed finding_count=0
+2026-03-28 01:17:41,879 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=http debug=False
+2026-03-28 01:19:47,579 INFO phishing_server - request_started route=/server-status
+2026-03-28 01:19:47,579 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-28 01:19:49,208 INFO phishing_server - request_started route=/check-msg request_id=f3683708-003d-4eb2-b4d2-bf4f590b86c7
+2026-03-28 01:19:49,208 INFO phishing_server - link_scan_started url_count=1
+2026-03-28 01:19:50,558 INFO phishing_server - link_scan_completed finding_count=1
+2026-03-28 01:19:50,597 INFO phishing_server - Analysis result stored in cache
+2026-03-28 01:19:50,597 INFO phishing_server - analysis_completed result_status=OK score=30 finding_count=1
+2026-03-28 01:19:50,597 INFO phishing_server - request_completed route=/check-msg request_id=f3683708-003d-4eb2-b4d2-bf4f590b86c7 status=200 result_status=OK score=30
+2026-03-28 01:19:53,200 INFO phishing_server - request_started route=/check-msg request_id=5cca8ba2-2350-4b7d-8c74-6a51ff1d1d9e
+2026-03-28 01:19:53,215 INFO phishing_server - Analysis cache hit
+2026-03-28 01:19:53,215 INFO phishing_server - request_completed route=/check-msg request_id=5cca8ba2-2350-4b7d-8c74-6a51ff1d1d9e status=200 result_status=OK score=30
+2026-03-28 01:19:54,134 INFO phishing_server - request_started route=/check-msg request_id=bd0cc576-354c-47b2-9d4a-e588200a6df3
+2026-03-28 01:19:54,165 INFO phishing_server - Analysis cache hit
+2026-03-28 01:19:54,165 INFO phishing_server - request_completed route=/check-msg request_id=bd0cc576-354c-47b2-9d4a-e588200a6df3 status=200 result_status=OK score=30
+2026-03-28 01:25:14,532 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=False
+2026-03-28 01:25:29,707 INFO phishing_server - request_started route=/server-status
+2026-03-28 01:25:29,707 INFO phishing_server - request_completed route=/server-status status=200
+2026-03-28 01:25:54,862 INFO phishing_server - request_started route=/server-status
+2026-03-28 01:25:54,865 INFO phishing_server - request_completed route=/server-status status=200
+2026-04-12 00:12:26,753 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:12:26,754 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:12:26,755 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:12:26,755 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:12:26,757 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:12:26,757 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:12:26,759 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:12:26,760 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:12:26,761 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:12:26,762 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-04-12 00:12:26,762 INFO phishing_server - link_scan_completed finding_count=2
+2026-04-12 00:12:26,762 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:12:26,762 WARNING phishing_server - link_scan_ssrf_blocked
+2026-04-12 00:12:26,762 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:12:26,763 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:12:26,765 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:12:26,766 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:12:26,766 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:12:26,766 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:12:26,767 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:12:26,768 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:12:26,769 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:18:10,081 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:18:10,082 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:18:10,086 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:18:10,086 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:18:10,088 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:18:10,088 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:18:10,088 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:18:10,090 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:18:10,092 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:18:10,092 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-04-12 00:18:10,092 INFO phishing_server - link_scan_completed finding_count=2
+2026-04-12 00:18:10,094 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:18:10,094 WARNING phishing_server - link_scan_ssrf_blocked
+2026-04-12 00:18:10,094 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:18:10,095 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:18:10,096 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:18:10,099 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:18:10,099 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:18:10,100 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:18:10,100 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:18:10,104 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:18:10,105 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:20:01,257 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=False
+2026-04-12 00:20:31,145 INFO phishing_server - request_started route=/server-status
+2026-04-12 00:20:31,145 INFO phishing_server - request_completed route=/server-status status=200
+2026-04-12 00:20:57,189 INFO phishing_server - request_started route=/server-status
+2026-04-12 00:20:57,189 INFO phishing_server - request_completed route=/server-status status=200
+2026-04-12 00:21:05,534 INFO phishing_server - request_started route=/check-msg request_id=1ee92e63-20fe-4e0f-8943-21c222164228
+2026-04-12 00:21:05,554 INFO phishing_server - Analysis cache hit
+2026-04-12 00:21:05,555 INFO phishing_server - request_completed route=/check-msg request_id=1ee92e63-20fe-4e0f-8943-21c222164228 status=200 result_status=OK score=30
+2026-04-12 00:21:44,649 INFO phishing_server - request_started route=/check-msg request_id=b14fa262-754f-41c1-8ae3-d201938505da
+2026-04-12 00:21:44,662 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:21:44,662 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:21:44,726 INFO phishing_server - Analysis result stored in cache
+2026-04-12 00:21:44,726 INFO phishing_server - analysis_completed result_status=WARNING score=90 finding_count=7
+2026-04-12 00:21:44,726 INFO phishing_server - request_completed route=/check-msg request_id=b14fa262-754f-41c1-8ae3-d201938505da status=200 result_status=WARNING score=90
+2026-04-12 00:22:54,445 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:22:58,358 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:23:08,692 INFO phishing_server - request_started route=/server-status
+2026-04-12 00:23:08,692 INFO phishing_server - request_completed route=/server-status status=200
+2026-04-12 00:23:11,910 INFO phishing_server - request_started route=/server-status
+2026-04-12 00:23:11,911 INFO phishing_server - request_completed route=/server-status status=200
+2026-04-12 00:23:13,509 INFO phishing_server - request_started route=/check-msg request_id=d9290af2-53eb-487b-b38d-bb64defef35c
+2026-04-12 00:23:13,544 INFO phishing_server - Analysis cache hit
+2026-04-12 00:23:13,544 INFO phishing_server - request_completed route=/check-msg request_id=d9290af2-53eb-487b-b38d-bb64defef35c status=200 result_status=WARNING score=90
+2026-04-12 00:23:14,235 INFO phishing_server - request_started route=/check-msg request_id=4d35627b-c6bc-44c3-bc4f-6b5dd461524b
+2026-04-12 00:23:14,281 INFO phishing_server - Analysis cache hit
+2026-04-12 00:23:14,294 INFO phishing_server - request_completed route=/check-msg request_id=4d35627b-c6bc-44c3-bc4f-6b5dd461524b status=200 result_status=WARNING score=90
+2026-04-12 00:23:24,925 INFO phishing_server - request_started route=/check-msg request_id=3cd62127-53ee-425d-9131-3f00f73de3fb
+2026-04-12 00:23:24,941 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:23:24,942 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:23:24,964 INFO phishing_server - Analysis result stored in cache
+2026-04-12 00:23:24,964 INFO phishing_server - analysis_completed result_status=WARNING score=90 finding_count=7
+2026-04-12 00:23:24,964 INFO phishing_server - request_completed route=/check-msg request_id=3cd62127-53ee-425d-9131-3f00f73de3fb status=200 result_status=WARNING score=90
+2026-04-12 00:23:32,100 INFO phishing_server - request_started route=/check-msg request_id=2bba5636-7407-4a7c-8de9-ea6f06e61f0c
+2026-04-12 00:23:32,121 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:23:33,286 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:23:33,310 INFO phishing_server - Analysis result stored in cache
+2026-04-12 00:23:33,310 INFO phishing_server - analysis_completed result_status=WARNING score=90 finding_count=8
+2026-04-12 00:23:33,324 INFO phishing_server - request_completed route=/check-msg request_id=2bba5636-7407-4a7c-8de9-ea6f06e61f0c status=200 result_status=WARNING score=90
+2026-04-12 00:23:42,729 INFO phishing_server - request_started route=/check-msg request_id=b2ed3ed0-8e24-41f0-95f3-a1a1792f0c9f
+2026-04-12 00:23:42,763 INFO phishing_server - Analysis cache hit
+2026-04-12 00:23:42,763 INFO phishing_server - request_completed route=/check-msg request_id=b2ed3ed0-8e24-41f0-95f3-a1a1792f0c9f status=200 result_status=WARNING score=90
+2026-04-12 00:24:12,546 INFO phishing_server - request_started route=/check-msg request_id=6ed4e936-6487-4345-b6fb-1fb094ba8df4
+2026-04-12 00:24:12,612 INFO phishing_server - Analysis cache hit
+2026-04-12 00:24:12,612 INFO phishing_server - request_completed route=/check-msg request_id=6ed4e936-6487-4345-b6fb-1fb094ba8df4 status=200 result_status=WARNING score=90
+2026-04-12 00:24:23,535 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:26:00,493 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:27:04,187 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:25,411 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:25,591 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:25,591 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-04-12 00:27:25,591 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:27:25,593 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:25,593 WARNING phishing_server - link_scan_ssrf_blocked
+2026-04-12 00:27:25,593 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:27:25,596 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:25,596 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:27:25,598 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:27:25,598 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:25,598 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:27:25,598 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:25,600 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:25,600 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:39,809 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:27:55,417 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:27:55,417 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:55,422 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:55,422 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:55,424 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:27:55,424 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:55,424 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:55,424 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:55,519 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:55,519 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-04-12 00:27:55,519 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:27:55,523 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:55,523 WARNING phishing_server - link_scan_ssrf_blocked
+2026-04-12 00:27:55,523 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:27:55,523 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:55,523 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:27:55,528 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:27:55,528 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:55,528 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:27:55,528 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:27:55,530 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:27:55,530 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:09,293 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:28:13,271 INFO phishing_server - link_scan_started url_count=0
+2026-04-12 00:28:13,271 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:13,272 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:28:13,272 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:13,273 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:28:13,274 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:13,276 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:28:13,276 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:28:13,278 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:28:13,278 WARNING phishing_server - link_scan_redirect_expansion_failed
+2026-04-12 00:28:13,278 INFO phishing_server - link_scan_completed finding_count=2
+2026-04-12 00:28:13,280 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:28:13,280 WARNING phishing_server - link_scan_ssrf_blocked
+2026-04-12 00:28:13,280 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:28:13,282 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:28:13,282 INFO phishing_server - link_scan_completed finding_count=1
+2026-04-12 00:28:13,283 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:28:13,283 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:13,283 INFO phishing_server - link_scan_started url_count=2
+2026-04-12 00:28:13,283 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:13,287 INFO phishing_server - link_scan_started url_count=1
+2026-04-12 00:28:13,287 INFO phishing_server - link_scan_completed finding_count=0
+2026-04-12 00:28:52,031 INFO phishing_server - request_started route=/server-status
+2026-04-12 00:28:52,032 INFO phishing_server - request_completed route=/server-status status=200
+2026-04-12 00:28:55,123 INFO phishing_server - request_started route=/check-msg request_id=d533670a-61bd-41b5-b787-add2ae8fbbbd
+2026-04-12 00:28:55,139 INFO phishing_server - Analysis cache hit
+2026-04-12 00:28:55,139 INFO phishing_server - request_completed route=/check-msg request_id=d533670a-61bd-41b5-b787-add2ae8fbbbd status=200 result_status=WARNING score=90
+2026-04-12 00:29:02,013 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
+2026-04-12 00:29:06,622 INFO phishing_server - server_starting host=0.0.0.0 port=5000 scheme=https debug=True
